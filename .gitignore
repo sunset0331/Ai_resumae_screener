@@ -1,0 +1,16 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Django secret files
+.env
+
+# Trained model files
+*.pkl
+*.model
+
+# OS-specific files
+.DS_Store
